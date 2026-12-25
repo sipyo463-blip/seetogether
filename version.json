@@ -1,7 +1,7 @@
 {
- "code": 3,
- "name": "1.2",
- "file": "SeeTogether-1.2.apk",
- "sha256": "d62707d1296fe6cb0f7c39840d9079fce26c183c69b5942f8f284127f980eedf",
- "notes": "앱 안에서 바로 업데이트할 수 있어요"
+ "code": 4,
+ "name": "1.3",
+ "file": "SeeTogether-1.3.apk",
+ "sha256": "3605c97bd58d3654e149fc70c0953f10b630df848029be4c956052ef96a49842",
+ "notes": "사람처럼 말하는 ElevenLabs 음성을 고를 수 있어요"
 }
