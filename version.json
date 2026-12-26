@@ -1,7 +1,7 @@
 {
- "code": 9,
- "name": "1.8",
- "file": "SeeTogether-1.8.apk",
- "sha256": "2e79a724c15cd966241c7dfe7e1585e81bbd2682591f23b695caa3653c61700c",
- "notes": "0원 모드 추가: Gemini 무료 키와 무료 검색"
+ "code": 10,
+ "name": "1.9",
+ "file": "SeeTogether-1.9.apk",
+ "sha256": "785dca7993743ddf25128b0db4c69be4fd6d9715ff090302795416e88d250699",
+ "notes": "자막 추가: 화면 위나 아래에 말하는 내용 표시"
 }
