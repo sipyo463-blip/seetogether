@@ -1,7 +1,7 @@
 {
- "code": 7,
- "name": "1.6",
- "file": "SeeTogether-1.6.apk",
- "sha256": "91fe117cba1ff99bbf53663318bac5cf87cf24c3061ef41933963333361228cb",
- "notes": "게임 매뉴얼 웹페이지를 읽고 안내해요. 가로 화면 지원, 눌러서 말하기"
+ "code": 8,
+ "name": "1.7",
+ "file": "SeeTogether-1.7.apk",
+ "sha256": "2bcefa07b6fe662acddf2bebb967a0604817dc77266514e11ac5ba0ab8880586",
+ "notes": "말만 하면 인터넷에서 찾아 게임을 안내해요"
 }
