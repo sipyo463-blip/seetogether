@@ -1,7 +1,7 @@
 {
- "code": 8,
- "name": "1.7",
- "file": "SeeTogether-1.7.apk",
- "sha256": "2bcefa07b6fe662acddf2bebb967a0604817dc77266514e11ac5ba0ab8880586",
- "notes": "말만 하면 인터넷에서 찾아 게임을 안내해요"
+ "code": 9,
+ "name": "1.8",
+ "file": "SeeTogether-1.8.apk",
+ "sha256": "2e79a724c15cd966241c7dfe7e1585e81bbd2682591f23b695caa3653c61700c",
+ "notes": "0원 모드 추가: Gemini 무료 키와 무료 검색"
 }
