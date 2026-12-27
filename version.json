@@ -1,7 +1,7 @@
 {
- "code": 10,
- "name": "1.9",
- "file": "SeeTogether-1.9.apk",
- "sha256": "785dca7993743ddf25128b0db4c69be4fd6d9715ff090302795416e88d250699",
- "notes": "자막 추가: 화면 위나 아래에 말하는 내용 표시"
+ "code": 11,
+ "name": "2.0",
+ "file": "SeeTogether-2.0.apk",
+ "sha256": "0c5965535a29a7bcad2cb598ce13435b52fbb85c050fdf5df99a01de056e8b32",
+ "notes": "글로 묻기와 화면 번역 추가"
 }
