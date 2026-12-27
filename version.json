@@ -1,7 +1,7 @@
 {
- "code": 12,
- "name": "2.1",
- "file": "SeeTogether-2.1.apk",
- "sha256": "7ae202e0a40c05150b10defb3dcdb1907b3eb2b402054e3c3523123cea50194c",
- "notes": "글·번역 창을 더 투명하게, 끌어서 이동"
+ "code": 13,
+ "name": "2.2",
+ "file": "SeeTogether-2.2.apk",
+ "sha256": "0921b5f2e73d35a6fe35c43a40b079a1abdbbabfdf8f3a1d4bcf62fbc1f2dd16",
+ "notes": "키보드에 글·번역 창이 가려지던 문제 수정"
 }
