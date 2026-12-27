@@ -1,7 +1,7 @@
 {
- "code": 15,
- "name": "2.4",
- "file": "SeeTogether-2.4.apk",
- "sha256": "35eba144732565ee50116c88e5f7e8a9c466a1784c681d638bd5530dae33e228",
- "notes": "글·번역 창 투명도 조절 막대"
+ "code": 16,
+ "name": "2.5",
+ "file": "SeeTogether-2.5.apk",
+ "sha256": "33975413a6316e50a80c22c7e91e18320db2b3c94970f3d3d2e128c9b2c1c72b",
+ "notes": "글·번역 창을 팝업 창 방식으로: 상단 이동, 테두리 크기 조절, 점세개 투명도"
 }
