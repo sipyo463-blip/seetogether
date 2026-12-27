@@ -1,7 +1,7 @@
 {
- "code": 18,
- "name": "2.7",
- "file": "SeeTogether-2.7.apk",
- "sha256": "cefa84640dbdb976dd34acad2079c8bcc5bb6775249386e080a0e48910f6c6c1",
- "notes": "올가미로 고른 영역만 대화하기"
+ "code": 19,
+ "name": "2.8",
+ "file": "SeeTogether-2.8.apk",
+ "sha256": "a6e0b8a103c7634aca1c1117bd4b5baa12391cfbf32c27d2c8b60a9de323316b",
+ "notes": "글·번역 창에서 답을 음성으로 듣기"
 }
