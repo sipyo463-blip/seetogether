@@ -1,7 +1,7 @@
 {
- "code": 14,
- "name": "2.3",
- "file": "SeeTogether-2.3.apk",
- "sha256": "9823e59f85b99d2d3ddc84b404611ee875429c29f3297e247dbb83cefdf7c73c",
- "notes": "글·번역 창 크기 조절"
+ "code": 15,
+ "name": "2.4",
+ "file": "SeeTogether-2.4.apk",
+ "sha256": "35eba144732565ee50116c88e5f7e8a9c466a1784c681d638bd5530dae33e228",
+ "notes": "글·번역 창 투명도 조절 막대"
 }
