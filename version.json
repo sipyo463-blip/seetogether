@@ -1,7 +1,7 @@
 {
- "code": 21,
- "name": "3.0",
- "file": "SeeTogether-3.0.apk",
- "sha256": "4772acd7a51423355df560b7392eae92a5a7df8ecdb30af9c239a3de687d11ee",
- "notes": "투명도 아이콘, 닫기 버튼, 모든 떠 있는 버튼으로 이동"
+ "code": 22,
+ "name": "3.1",
+ "file": "SeeTogether-3.1.apk",
+ "sha256": "92e4d7bb8cc100929a3ae7c7d47a3cd0cc1fbfce00f722c9d8bfd670f8ad8187",
+ "notes": "전체 화면 공유 기본, 닫기 버튼 수정, 아이콘 하단 고정, 크기 조절 테두리 표시"
 }
