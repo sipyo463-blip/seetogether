@@ -1,7 +1,7 @@
 {
- "code": 19,
- "name": "2.8",
- "file": "SeeTogether-2.8.apk",
- "sha256": "a6e0b8a103c7634aca1c1117bd4b5baa12391cfbf32c27d2c8b60a9de323316b",
- "notes": "글·번역 창에서 답을 음성으로 듣기"
+ "code": 20,
+ "name": "2.9",
+ "file": "SeeTogether-2.9.apk",
+ "sha256": "7fae890d381c2423daa3eeae37da5252107b5bfe7d492630aabf0dd4320e5aa7",
+ "notes": "올가미 영역의 바뀐 화면 인식, 창 간소화, 버튼 가장자리 접기"
 }
