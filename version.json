@@ -1,7 +1,7 @@
 {
- "code": 20,
- "name": "2.9",
- "file": "SeeTogether-2.9.apk",
- "sha256": "7fae890d381c2423daa3eeae37da5252107b5bfe7d492630aabf0dd4320e5aa7",
- "notes": "올가미 영역의 바뀐 화면 인식, 창 간소화, 버튼 가장자리 접기"
+ "code": 21,
+ "name": "3.0",
+ "file": "SeeTogether-3.0.apk",
+ "sha256": "4772acd7a51423355df560b7392eae92a5a7df8ecdb30af9c239a3de687d11ee",
+ "notes": "투명도 아이콘, 닫기 버튼, 모든 떠 있는 버튼으로 이동"
 }
