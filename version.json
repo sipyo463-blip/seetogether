@@ -1,7 +1,7 @@
 {
- "code": 23,
- "name": "3.2",
- "file": "SeeTogether-3.2.apk",
- "sha256": "f2c2b538c24ef2d22eeb7c1da1d3d9f7a9b91cca3941e74ece4d5163df3ac85c",
- "notes": "키보드에 가릴 때만 창 올리기, 질문하기·번역 버튼"
+ "code": 24,
+ "name": "3.3",
+ "file": "SeeTogether-3.3.apk",
+ "sha256": "90f668fcd42604fd60020ea813fcd1cdce27240aa68e0b254cc23b5d893c5961",
+ "notes": "말이 없어도 5분 동안 듣기"
 }
